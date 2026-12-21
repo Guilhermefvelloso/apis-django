@@ -11,7 +11,7 @@ def listar_tarefas(request):
             "id": t.id,
             "titulo": t.titulo,
             "descricao": t.descricao,
-            "concluida": t.concluida,
+            "status": t.status,
             "usuario_responsavel": t.usuario_responsavel.nome if t.usuario_responsavel else None
         })
 
