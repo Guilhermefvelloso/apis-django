@@ -31,8 +31,8 @@ Como Executar
 
 1. Clonar o repositório
 
-git clone https://github.com/Guilhermefvelloso/prova.git
-cd prova
+git clone https://github.com/Guilhermefvelloso/apis-django.git
+cd apis-django/prova
 
 2. Iniciar os containers
 
